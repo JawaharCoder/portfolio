@@ -3,11 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#090d18" />
+    <meta name="theme-color" content="#050506" />
     <meta
       name="description"
       content="Portfolio of Jawahar — Java Tech Lead specialising in Spring Boot, microservices, Kafka, cloud-native systems and full-stack development."
     />
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="assets/favicon/favicon-32.png"
+    />
+    <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
 
     <title>Jawahar | Java Tech Lead & Backend Engineer</title>
     <style>
@@ -512,14 +520,11 @@
         }
       }
     </style>
-    <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link
-      rel="icon"
-      type="image/png"
-      sizes="32x32"
-      href="assets/favicon/favicon-32.png"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&display=swap"
+      rel="stylesheet"
     />
-    <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png" />
+    <link rel="stylesheet" href="css/web-theme.css" />
   </head>
   <body>
     <header class="nav">
@@ -1037,5 +1042,8 @@
           a.addEventListener("click", () => links.classList.remove("open")),
         );
     </script>
+    <canvas id="city" aria-hidden="true"></canvas>
+    <button id="lights" type="button">Lights on</button>
+    <script src="js/web-theme.js"></script>
   </body>
 </html>
